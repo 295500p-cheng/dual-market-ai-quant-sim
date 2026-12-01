@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-11-30T09:38:11",
+  "updatedAt": "2026-12-01T04:35:46",
   "scoredCount": 41,
-  "target": "a_share",
+  "target": "us_stock",
+  "status": "美股数据不足/本轮跳过",
   "aShareCandidates": 5,
   "usStockCandidates": 0,
   "top": {
