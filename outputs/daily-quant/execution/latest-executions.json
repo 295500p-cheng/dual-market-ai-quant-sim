@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:26:35",
+  "updatedAt": "2026-12-03T20:55:18",
   "status": "自动执行模拟，不是真实交易",
   "note": "仅按策略信号生成模拟买入、止盈、止损和持有记录；未连接券商，不会真实下单。",
   "metrics": {
@@ -111,15 +111,15 @@
       "risk_note": "缺少当日可核验行情或买入区，不能模拟成交；不会使用旧推荐价格推算成交。"
     },
     {
-      "signal_id": "2026-12-03T16:26:35|美股|ASML",
-      "updated_at": "2026-12-03T16:26:35",
+      "signal_id": "2026-12-03T20:55:18|美股|ASML",
+      "updated_at": "2026-12-03T20:55:18",
       "market": "美股",
       "symbol": "ASML",
       "name": "ASML Holding N.V.",
       "action": "盘中：强势观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-03T16:26:32+00:00",
-      "current_price": "1365.71",
+      "quote_time": "2026-12-03T20:55:15+00:00",
+      "current_price": "1359.96",
       "buy_zone": "1354.78-1373.90",
       "entry_status": "等待触发",
       "entry_price": "",
@@ -128,18 +128,18 @@
       "exit_status": "未执行",
       "exit_price": "",
       "result_return": "",
-      "risk_note": "强势信号连续确认 1/2；等待下一轮15分钟行情再次确认后再模拟买入。"
+      "risk_note": "当前不在美股自动买入时间窗；仍会继续检查已有持仓的止盈、止损和到期退出。"
     },
     {
-      "signal_id": "2026-12-03T16:26:35|美股|AMD",
-      "updated_at": "2026-12-03T16:26:35",
+      "signal_id": "2026-12-03T20:55:18|美股|AMD",
+      "updated_at": "2026-12-03T20:55:18",
       "market": "美股",
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "action": "盘中：高风险强势观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-03T16:26:33+00:00",
-      "current_price": "490.06",
+      "quote_time": "2026-12-03T20:55:15+00:00",
+      "current_price": "487.30",
       "buy_zone": "486.14-493.00",
       "entry_status": "等待触发",
       "entry_price": "",
@@ -151,15 +151,15 @@
       "risk_note": "高风险强势信号只保留观察，不自动模拟买入。"
     },
     {
-      "signal_id": "2026-12-03T16:26:35|美股|MU",
-      "updated_at": "2026-12-03T16:26:35",
+      "signal_id": "2026-12-03T20:55:18|美股|MU",
+      "updated_at": "2026-12-03T20:55:18",
       "market": "美股",
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
       "action": "盘中：高风险强势观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-03T16:26:32+00:00",
-      "current_price": "770.60",
+      "quote_time": "2026-12-03T20:55:15+00:00",
+      "current_price": "755.35",
       "buy_zone": "764.44-775.22",
       "entry_status": "等待触发",
       "entry_price": "",
@@ -171,15 +171,15 @@
       "risk_note": "高风险强势信号只保留观察，不自动模拟买入。"
     },
     {
-      "signal_id": "2026-12-03T16:26:35|美股|LRCX",
-      "updated_at": "2026-12-03T16:26:35",
+      "signal_id": "2026-12-03T20:55:18|美股|LRCX",
+      "updated_at": "2026-12-03T20:55:18",
       "market": "美股",
       "symbol": "LRCX",
       "name": "Lam Research Corporation",
       "action": "盘中：强势观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-03T16:26:31+00:00",
-      "current_price": "212.10",
+      "quote_time": "2026-12-03T20:55:14+00:00",
+      "current_price": "210.00",
       "buy_zone": "210.40-213.37",
       "entry_status": "等待触发",
       "entry_price": "",
@@ -188,18 +188,18 @@
       "exit_status": "未执行",
       "exit_price": "",
       "result_return": "",
-      "risk_note": "强势信号连续确认 1/2；等待下一轮15分钟行情再次确认后再模拟买入。"
+      "risk_note": "当前不在美股自动买入时间窗；仍会继续检查已有持仓的止盈、止损和到期退出。"
     },
     {
-      "signal_id": "2026-12-03T16:26:35|美股|AMAT",
-      "updated_at": "2026-12-03T16:26:35",
+      "signal_id": "2026-12-03T20:55:18|美股|AMAT",
+      "updated_at": "2026-12-03T20:55:18",
       "market": "美股",
       "symbol": "AMAT",
       "name": "Applied Materials, Inc.",
       "action": "盘中：强势观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-03T16:26:33+00:00",
-      "current_price": "346.79",
+      "quote_time": "2026-12-03T20:55:15+00:00",
+      "current_price": "342.36",
       "buy_zone": "344.02-348.87",
       "entry_status": "等待触发",
       "entry_price": "",
@@ -208,7 +208,7 @@
       "exit_status": "未执行",
       "exit_price": "",
       "result_return": "",
-      "risk_note": "强势信号连续确认 1/2；等待下一轮15分钟行情再次确认后再模拟买入。"
+      "risk_note": "当前不在美股自动买入时间窗；仍会继续检查已有持仓的止盈、止损和到期退出。"
     }
   ]
 }
