@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T13:40:18",
+  "updatedAt": "2026-12-04T21:55:36",
   "scoredCount": 41,
-  "target": "a_share",
+  "target": "us_stock",
   "aShareCandidates": 5,
   "usStockCandidates": 0,
   "top": {
