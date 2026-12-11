@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T07:03:20",
+  "updatedAt": "2026-12-11T10:48:38",
   "marketUpdatedAt": {
-    "us_stock": "2026-12-11T07:03:20",
+    "us_stock": "2026-12-11T10:48:38",
     "a_share": "2026-12-10T23:58:45"
   },
   "fetchStatus": "success",
@@ -1012,7 +1012,7 @@
       "risk_flags": "订单周期;财报风险",
       "current_price": 177.87,
       "previous_close": 191.72,
-      "open_price": 185.9499969482422,
+      "open_price": 185.89999389648438,
       "high_price": 192.75,
       "low_price": 177.54,
       "change_pct": -7.2241,
@@ -1137,7 +1137,7 @@
       "risk_flags": "利润率;资本开支;消费",
       "current_price": 249.89,
       "previous_close": 257.55,
-      "open_price": 255.07960510253906,
+      "open_price": 254.77999877929688,
       "high_price": 258.53,
       "low_price": 249.185,
       "change_pct": -2.9742,
@@ -1262,7 +1262,7 @@
       "risk_flags": "业绩指引;估值",
       "current_price": 169.42,
       "previous_close": 174.77,
-      "open_price": 172.0,
+      "open_price": 172.39999389648438,
       "high_price": 174.43,
       "low_price": 166.85,
       "change_pct": -3.0612,
@@ -1400,16 +1400,16 @@
       "risk_level": "",
       "overnight_fit": "",
       "risk_flags": "",
-      "current_price": 26.23,
-      "previous_close": 20.73,
-      "open_price": 21.700000762939453,
-      "high_price": 26.229999542236328,
-      "low_price": 26.229999542236328,
-      "change_pct": 26.5316,
+      "current_price": 26.01,
+      "previous_close": 26.23,
+      "open_price": 27.3700008392334,
+      "high_price": 27.95,
+      "low_price": 25.79,
+      "change_pct": -0.8387,
       "volume": 0.0,
       "turnover": 0.0,
-      "timestamp": "2026-12-10T21:15:01+00:00",
-      "raw_time": 1796937301.0
+      "timestamp": "2026-12-11T10:33:31+00:00",
+      "raw_time": 1796985211.0
     }
   ],
   "errors": []
