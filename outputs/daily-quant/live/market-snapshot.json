@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T06:56:26",
+  "updatedAt": "2026-12-16T09:27:30",
   "marketUpdatedAt": {
-    "us_stock": "2026-12-16T06:56:26",
+    "us_stock": "2026-12-16T09:27:30",
     "a_share": "2026-12-16T02:53:51"
   },
   "fetchStatus": "success",
@@ -1400,16 +1400,16 @@
       "risk_level": "",
       "overnight_fit": "",
       "risk_flags": "",
-      "current_price": 25.4,
-      "previous_close": 24.61,
-      "open_price": 23.739999771118164,
-      "high_price": 25.399999618530273,
-      "low_price": 25.399999618530273,
-      "change_pct": 3.2101,
+      "current_price": 24.28,
+      "previous_close": 25.4,
+      "open_price": 24.420000076293945,
+      "high_price": 24.51,
+      "low_price": 24.28,
+      "change_pct": -4.4094,
       "volume": 0.0,
       "turnover": 0.0,
-      "timestamp": "2026-12-15T21:15:01+00:00",
-      "raw_time": 1797369301.0
+      "timestamp": "2026-12-16T09:12:16+00:00",
+      "raw_time": 1797412336.0
     }
   ],
   "errors": []
