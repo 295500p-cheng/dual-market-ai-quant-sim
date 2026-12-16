@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T12:10:44",
+  "updatedAt": "2026-12-16T17:53:48",
   "marketUpdatedAt": {
     "us_stock": "2026-12-16T09:27:30",
-    "a_share": "2026-12-16T12:10:44"
+    "a_share": "2026-12-16T17:53:48"
   },
   "fetchStatus": "success",
   "sources": {
@@ -669,9 +669,9 @@
       "change_pct": 6.4135,
       "volume": 47495227.0,
       "turnover": 20625820349.22,
-      "timestamp": "2026-12-16 15:35:30",
+      "timestamp": "2026-12-16 16:29:30",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:30",
+      "raw_time": "16:29:30",
       "benchmark_change_pct": 1.2903,
       "sector_change_pct": 5.8919
     },
@@ -695,9 +695,9 @@
       "change_pct": 5.3704,
       "volume": 92994942.0,
       "turnover": 18047043709.1,
-      "timestamp": "2026-12-16 15:35:00",
+      "timestamp": "2026-12-16 16:29:00",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:00",
+      "raw_time": "16:29:00",
       "benchmark_change_pct": 1.2903,
       "sector_change_pct": 5.8919
     },
@@ -721,9 +721,9 @@
       "change_pct": 2.1842,
       "volume": 57375575.0,
       "turnover": 4494272203.42,
-      "timestamp": "2026-12-16 15:36:00",
+      "timestamp": "2026-12-16 16:30:00",
       "raw_date": "2026-12-16",
-      "raw_time": "15:36:00",
+      "raw_time": "16:30:00",
       "benchmark_change_pct": 0.0971,
       "sector_change_pct": 2.1842
     },
@@ -747,9 +747,9 @@
       "change_pct": 0.5553,
       "volume": 29338794.0,
       "turnover": 1383362976.6,
-      "timestamp": "2026-12-16 15:36:00",
+      "timestamp": "2026-12-16 16:30:00",
       "raw_date": "2026-12-16",
-      "raw_time": "15:36:00",
+      "raw_time": "16:30:00",
       "benchmark_change_pct": 0.0971,
       "sector_change_pct": 0.5553
     },
@@ -877,9 +877,9 @@
       "change_pct": -0.3927,
       "volume": 12656234.0,
       "turnover": 7139983720.63,
-      "timestamp": "2026-12-16 15:35:30",
+      "timestamp": "2026-12-16 16:29:30",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:30",
+      "raw_time": "16:29:30",
       "benchmark_change_pct": 0.0971,
       "sector_change_pct": -0.3927
     },
@@ -929,9 +929,9 @@
       "change_pct": 0.4189,
       "volume": 29877216.0,
       "turnover": 6152657512.15,
-      "timestamp": "2026-12-16 15:35:00",
+      "timestamp": "2026-12-16 16:29:00",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:00",
+      "raw_time": "16:29:00",
       "benchmark_change_pct": 1.2903,
       "sector_change_pct": 0.4189
     },
@@ -955,9 +955,9 @@
       "change_pct": -2.2828,
       "volume": 30631256.0,
       "turnover": 2291091674.17,
-      "timestamp": "2026-12-16 15:35:15",
+      "timestamp": "2026-12-16 16:29:15",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:15",
+      "raw_time": "16:29:15",
       "benchmark_change_pct": 0.0971,
       "sector_change_pct": -2.2828
     },
@@ -981,9 +981,9 @@
       "change_pct": -0.1334,
       "volume": 34845113.0,
       "turnover": 2334200428.64,
-      "timestamp": "2026-12-16 15:35:45",
+      "timestamp": "2026-12-16 16:29:45",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:45",
+      "raw_time": "16:29:45",
       "benchmark_change_pct": 1.2903,
       "sector_change_pct": -0.1334
     },
@@ -1007,9 +1007,9 @@
       "change_pct": -0.6601,
       "volume": 98208440.0,
       "turnover": 1779250541.35,
-      "timestamp": "2026-12-16 15:35:15",
+      "timestamp": "2026-12-16 16:29:15",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:15",
+      "raw_time": "16:29:15",
       "benchmark_change_pct": 1.2903,
       "sector_change_pct": -0.6601
     },
@@ -1085,9 +1085,9 @@
       "change_pct": -2.1757,
       "volume": 37622590.0,
       "turnover": 3502207359.81,
-      "timestamp": "2026-12-16 15:35:15",
+      "timestamp": "2026-12-16 16:29:15",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:15",
+      "raw_time": "16:29:15",
       "benchmark_change_pct": 0.0971,
       "sector_change_pct": -2.1757
     },
@@ -1215,9 +1215,9 @@
       "change_pct": 0.0971,
       "volume": 138013265.0,
       "turnover": 404373329828.0,
-      "timestamp": "2026-12-16 15:35:39",
+      "timestamp": "2026-12-16 15:43:39",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:39"
+      "raw_time": "15:43:39"
     },
     {
       "market": "A股",
@@ -1263,9 +1263,9 @@
       "change_pct": -0.001,
       "volume": 11202453.0,
       "turnover": 96957206128.0,
-      "timestamp": "2026-12-16 15:35:39",
+      "timestamp": "2026-12-16 15:43:39",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:39"
+      "raw_time": "15:43:39"
     },
     {
       "market": "A股",
@@ -1287,9 +1287,9 @@
       "change_pct": 0.0819,
       "volume": 129452075.0,
       "turnover": 247088352680.0,
-      "timestamp": "2026-12-16 15:35:39",
+      "timestamp": "2026-12-16 15:43:39",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:39"
+      "raw_time": "15:43:39"
     },
     {
       "market": "A股",
@@ -1335,9 +1335,9 @@
       "change_pct": 1.364,
       "volume": 3842947391.0,
       "turnover": 9098830095.682,
-      "timestamp": "2026-12-16 15:35:00",
+      "timestamp": "2026-12-16 16:29:00",
       "raw_date": "2026-12-16",
-      "raw_time": "15:35:00"
+      "raw_time": "16:29:00"
     },
     {
       "market": "A股",
