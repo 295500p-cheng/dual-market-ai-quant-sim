@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T12:10:44",
-  "status": "A股收盘快照候选",
-  "note": "已用新浪财经A股收盘快照刷新次日候选和模拟执行；仍属于量化研究与模拟交易，不是真实下单指令。",
+  "updatedAt": "2026-12-16T22:08:09",
+  "status": "美股收盘快照候选",
+  "note": "已用 Yahoo Finance 美股收盘快照刷新次日候选和模拟执行；仍属于量化研究与模拟交易，不是真实下单指令。",
   "markets": {
     "a_share": [
       {
@@ -150,6 +150,152 @@
         }
       }
     ],
-    "us_stock": []
+    "us_stock": [
+      {
+        "market": "美股",
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "benchmark": "SMH",
+        "sourceTimestamp": "2026-12-16T21:00:01+00:00",
+        "rank": 1,
+        "action": "收盘：高风险强势观察",
+        "currentPrice": "当前 454.45",
+        "buyZone": "450.81-457.18",
+        "takeProfit": "470.36-483.99",
+        "stopLoss": "438.54",
+        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
+        "dayScore": 87,
+        "overnightScore": 65,
+        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
+        "logic": "AI GPU/半导体；相对基准 3.7533%。",
+        "risk": "高风险；高波动;产品预期;相对弱势风险",
+        "scoreBreakdown": {
+          "trend_score": 20,
+          "volume_price_score": 15,
+          "relative_strength_score": 20,
+          "relative_return": 3.7533,
+          "sector_sync_score": 15,
+          "event_risk_score": 4,
+          "overnight_fit_score": 13,
+          "total_score": 87
+        }
+      },
+      {
+        "market": "美股",
+        "symbol": "LRCX",
+        "name": "Lam Research Corporation",
+        "benchmark": "SMH",
+        "sourceTimestamp": "2026-12-16T21:00:01+00:00",
+        "rank": 2,
+        "action": "收盘：强势观察",
+        "currentPrice": "当前 184.87",
+        "buyZone": "183.39-185.98",
+        "takeProfit": "191.34-194.11",
+        "stopLoss": "180.25",
+        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
+        "dayScore": 87,
+        "overnightScore": 65,
+        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
+        "logic": "半导体设备；相对基准 2.396%。",
+        "risk": "中风险；订单周期;财报风险",
+        "scoreBreakdown": {
+          "trend_score": 20,
+          "volume_price_score": 14,
+          "relative_strength_score": 17,
+          "relative_return": 2.396,
+          "sector_sync_score": 15,
+          "event_risk_score": 8,
+          "overnight_fit_score": 13,
+          "total_score": 87
+        }
+      },
+      {
+        "market": "美股",
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "benchmark": "QQQ",
+        "sourceTimestamp": "2026-12-16T21:00:01+00:00",
+        "rank": 3,
+        "action": "收盘：强势观察",
+        "currentPrice": "当前 677.91",
+        "buyZone": "672.49-681.98",
+        "takeProfit": "701.64-711.81",
+        "stopLoss": "660.96",
+        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
+        "dayScore": 86,
+        "overnightScore": 65,
+        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
+        "logic": "AI应用/社交广告；相对基准 1.0889%。",
+        "risk": "中高风险；监管;广告周期;资本开支",
+        "scoreBreakdown": {
+          "trend_score": 20,
+          "volume_price_score": 15,
+          "relative_strength_score": 17,
+          "relative_return": 1.0889,
+          "sector_sync_score": 15,
+          "event_risk_score": 6,
+          "overnight_fit_score": 13,
+          "total_score": 86
+        }
+      },
+      {
+        "market": "美股",
+        "symbol": "MU",
+        "name": "Micron Technology, Inc.",
+        "benchmark": "SMH",
+        "sourceTimestamp": "2026-12-16T21:00:01+00:00",
+        "rank": 4,
+        "action": "收盘：高风险强势观察",
+        "currentPrice": "当前 801.79",
+        "buyZone": "795.38-806.60",
+        "takeProfit": "829.85-853.91",
+        "stopLoss": "773.73",
+        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
+        "dayScore": 82,
+        "overnightScore": 65,
+        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
+        "logic": "存储芯片；相对基准 2.3301%。",
+        "risk": "高风险；周期波动;财报跳空;库存周期",
+        "scoreBreakdown": {
+          "trend_score": 18,
+          "volume_price_score": 15,
+          "relative_strength_score": 17,
+          "relative_return": 2.3301,
+          "sector_sync_score": 15,
+          "event_risk_score": 4,
+          "overnight_fit_score": 13,
+          "total_score": 82
+        }
+      },
+      {
+        "market": "美股",
+        "symbol": "ORCL",
+        "name": "Oracle Corporation",
+        "benchmark": "QQQ",
+        "sourceTimestamp": "2026-12-16T21:03:49+00:00",
+        "rank": 5,
+        "action": "收盘：候选观察",
+        "currentPrice": "当前 112.42",
+        "buyZone": "111.52-113.09",
+        "takeProfit": "116.35-118.04",
+        "stopLoss": "109.61",
+        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
+        "dayScore": 81,
+        "overnightScore": 65,
+        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
+        "logic": "云/数据库；相对基准 1.8043%。",
+        "risk": "中高风险；财报跳空;订单预期",
+        "scoreBreakdown": {
+          "trend_score": 16,
+          "volume_price_score": 14,
+          "relative_strength_score": 17,
+          "relative_return": 1.8043,
+          "sector_sync_score": 15,
+          "event_risk_score": 6,
+          "overnight_fit_score": 13,
+          "total_score": 81
+        }
+      }
+    ]
   }
 }
