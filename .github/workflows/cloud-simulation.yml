@@ -114,7 +114,7 @@ jobs:
         run: scripts/run_cloud_cycle.sh "${{ steps.market.outputs.market }}" "${{ steps.market.outputs.mode }}"
 
       - name: Send WeChat notifications
-        if: always() && steps.market.outputs.run_cycle == 'true'
+        if: always() && (steps.cycle.outcome == 'success' || steps.cycle.outcome == 'failure')
         env:
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
         run: >-

@@ -1,0 +1,33 @@
+name: Simulation heartbeat
+on:
+  schedule:
+    - cron: "21 2,3,6,14-20 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  check:
+    concurrency: simulation-heartbeat-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: watchdog.json
+          key: heartbeat-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: heartbeat-
+      - name: Check for missed sessions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+        run: python3 work/market-data/watchdog.py
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('watchdog.json') != ''
+        with:
+          path: watchdog.json
+          key: heartbeat-${{ github.run_id }}-${{ github.run_attempt }}

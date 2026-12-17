@@ -130,18 +130,22 @@ def main():
     args = parser.parse_args()
 
     key = os.environ.get("SERVERCHAN_SENDKEY", "").strip()
+    market_keys = selected_market_keys(args.market)
+    state = read_json(STATE_PATH, {"sent": []})
+    state.setdefault("sent", [])
+    if not args.test and args.result == "success":
+        for market in market_keys:
+            state.setdefault("heartbeat", {})[market] = datetime.now(ZoneInfo("UTC")).isoformat()
+        write_json_atomic(STATE_PATH, state)
     if not key:
         print(json.dumps({"status": "skipped", "reason": "SERVERCHAN_SENDKEY missing"}))
         return
 
-    state = read_json(STATE_PATH, {"sent": []})
-    state.setdefault("sent", [])
     if args.test:
         send("云端模拟交易已连接", "GitHub 云端任务和微信推送连接成功。Mac 关机后仍会按交易时段运行。\n\n仅为模拟交易。", key)
         print(json.dumps({"status": "sent", "type": "test"}))
         return
 
-    market_keys = selected_market_keys(args.market)
     if args.result == "failure":
         for market_key in market_keys or ["cloud"]:
             local_date = datetime.now(ZoneInfo("UTC")).date().isoformat()
