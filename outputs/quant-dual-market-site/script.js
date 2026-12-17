@@ -76,10 +76,30 @@ segments.forEach((button) => {
 window.addEventListener("resize", () => drawChart(activeMarket));
 setMarket(activeMarket);
 
+const cloudSite = "https://295500p-cheng.github.io/dual-market-ai-quant-sim/quant-dual-market-site/";
+const localPreview = location.port === "4174";
+let cloudActive = false;
+let accountSnapshot;
+
 async function loadJson(path) {
-  const response = await fetch(path, { cache: "no-store" });
-  if (!response.ok) throw new Error(`无法读取 ${path}`);
-  return response.json();
+  return requestJson(cloudActive ? new URL(path, cloudSite) : path);
+}
+
+async function requestJson(path) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 10000);
+    try {
+      const response = await fetch(path, { cache: "no-store", signal: controller.signal });
+      if (!response.ok) throw new Error(`无法读取 ${path}`);
+      return await response.json();
+    } catch (error) {
+      if (attempt) throw error;
+    } finally {
+      clearTimeout(timer);
+    }
+    await new Promise(resolve => setTimeout(resolve, 1500));
+  }
 }
 
 function metric(label, value) {
@@ -214,9 +234,21 @@ function trendClass(value) {
 }
 
 async function renderPortfolioSummary() {
-  const data = await loadJson("../daily-quant/execution/portfolio-summary.json");
+  const data = accountSnapshot ?? await loadJson("../daily-quant/execution/portfolio-summary.json");
   const metrics = data.metrics ?? {};
-  document.querySelector("#portfolioUpdated").textContent = `更新时间：${data.updatedAt}`;
+  const stamp = document.querySelector("#portfolioUpdated");
+  const age = Date.now() - Date.parse(cloudActive ? data.updatedAt + "Z" : data.updatedAt);
+  const stale = !Number.isFinite(age) || age > 24 * 3600000;
+  const offline = localPreview && !cloudActive;
+  stamp.classList.toggle("negative", stale || offline);
+  stamp.textContent = (offline ? "云端不可用 · 本地快照 · " : cloudActive ? "云端 UTC · " : "") +
+    (stale ? "历史快照 · " : "") + "更新时间：" + (data.updatedAt || "未知");
+  if (stale && location.hostname !== "295500p-cheng.github.io") {
+    const link = document.createElement("a");
+    link.href = "https://295500p-cheng.github.io/dual-market-ai-quant-sim/quant-dual-market-site/";
+    link.textContent = " 查看云端面板";
+    stamp.append(link);
+  }
   document.querySelector("#pfTotalAssets").textContent = metrics.totalAssets ?? "待计算";
   document.querySelector("#pfInitialCapital").textContent = `初始 ${metrics.initialCapital ?? "待计算"} · ${data.status}`;
   document.querySelector("#pfPnl").textContent = metrics.cumulativePnl ?? "待计算";
@@ -731,6 +763,18 @@ function updateHeroMetrics() {
 }
 
 async function refreshLivePanels() {
+  if (localPreview) {
+    const url = new URL("../daily-quant/execution/portfolio-summary.json", cloudSite);
+    try {
+      const snapshot = await requestJson(url);
+      if (!snapshot.metrics || !snapshot.updatedAt) throw new Error("账户数据不完整");
+      accountSnapshot = snapshot;
+      cloudActive = true;
+    } catch {
+      accountSnapshot = null;
+      cloudActive = false;
+    }
+  }
   const settle = async (render, target, message) => {
     try {
       await render();

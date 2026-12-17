@@ -27,8 +27,16 @@ def check(now, cache=Path("watchdog.json")):
         marker = f"gap:{market}:{session}"
         sent = state.setdefault("sent", [])
         if marker not in sent:
-            subprocess.run(["gh", "workflow", "run", "cloud-simulation.yml",
-                            "--ref", "main", "-f", "market=auto"], check=True)
+            try:
+                subprocess.run(["gh", "workflow", "run", "cloud-simulation.yml",
+                                "--ref", "main", "-f", "market=auto"], check=True, timeout=30)
+            except (OSError, subprocess.SubprocessError):
+                if marker + ":failed" not in sent and os.environ.get("SERVERCHAN_SENDKEY"):
+                    send(f"{label}模拟任务补跑未确认", "盘中至少45分钟未更新，补跑请求未确认，请检查 GitHub Actions。",
+                         os.environ["SERVERCHAN_SENDKEY"])
+                    sent.append(marker + ":failed")
+                    write_json_atomic(cache, state)
+                raise
             sent.append(marker)
             write_json_atomic(cache, state)
         if marker + ":alert" not in sent:
