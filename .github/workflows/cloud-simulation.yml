@@ -57,6 +57,7 @@ jobs:
       - name: Check out simulation state
         uses: actions/checkout@v6
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Set up Python

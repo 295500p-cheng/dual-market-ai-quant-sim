@@ -32,23 +32,29 @@ def active_markets(now_utc=None):
     active = []
 
     if china.weekday() < 5 and (
-        within(china.time(), time(9, 25), time(11, 35))
-        or within(china.time(), time(12, 55), time(15, 10))
+        within(china.time(), time(9, 30), time(11, 30))
+        or within(china.time(), time(13), time(15))
     ):
         active.append("a_share")
 
-    if us.weekday() < 5 and within(us.time(), time(9, 25), time(16, 10)):
+    if us.weekday() < 5 and within(us.time(), time(9, 30), time(16)):
         active.append("us_stock")
 
     return active
 
 
 def cycle_request(schedule_expression="", now_utc=None):
-    if schedule_expression in CYCLE_SCHEDULES:
-        return CYCLE_SCHEDULES[schedule_expression]
+    # Queued cron jobs can start hours late. Never use the scheduled
+    # market as evidence that it is still trading.
+    now = now_utc or datetime.now(timezone.utc)
     if schedule_expression in REVIEW_SCHEDULES:
-        return REVIEW_SCHEDULES[schedule_expression]
-    active = active_markets(now_utc)
+        market, mode = REVIEW_SCHEDULES[schedule_expression]
+        zone, close = (CHINA_TZ, 15) if market == "a_share" else (US_TZ, 16)
+        local = now.astimezone(zone)
+        if local.weekday() < 5 and local.hour >= close:
+            return market, mode
+        return "closed", "cycle"
+    active = active_markets(now)
     if not active:
         return "closed", "cycle"
     if len(active) == 2:

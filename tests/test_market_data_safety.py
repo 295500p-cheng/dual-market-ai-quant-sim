@@ -283,11 +283,11 @@ class MarketDataSafetyTests(unittest.TestCase):
         now = datetime(2026, 7, 19, 15, 0, tzinfo=timezone.utc)
         self.assertEqual(cloud_schedule.active_markets(now), [])
 
-    def test_cloud_schedule_keeps_intended_market_when_runner_is_late(self):
+    def test_cloud_schedule_routes_both_crons_to_open_us_market(self):
         late = datetime(2026, 7, 21, 18, 0, tzinfo=timezone.utc)
         self.assertEqual(
             cloud_schedule.cycle_request(cloud_schedule.A_SHARE_CRON, late),
-            ("a_share", "cycle"),
+            ("us_stock", "cycle"),
         )
         self.assertEqual(
             cloud_schedule.cycle_request(cloud_schedule.US_STOCK_CRON, late),
@@ -296,7 +296,7 @@ class MarketDataSafetyTests(unittest.TestCase):
 
     def test_cloud_schedule_selects_daily_review(self):
         self.assertEqual(
-            cloud_schedule.cycle_request("5 15 * * 1-5"),
+            cloud_schedule.cycle_request("5 15 * * 1-5", datetime(2026, 12, 17, 7, 5, tzinfo=timezone.utc)),
             ("a_share", "review"),
         )
 
@@ -383,17 +383,22 @@ class MarketDataSafetyTests(unittest.TestCase):
         self.assertEqual(diagnostics["usStockClosedTrades"], 7)
 
     def test_cloud_close_schedule_forces_a_share_review(self):
-        now = datetime(2026, 7, 19, 15, 0, tzinfo=timezone.utc)
+        now = datetime(2026, 7, 20, 7, 5, tzinfo=timezone.utc)
         self.assertEqual(cloud_schedule.cycle_request("5 15 * * 1-5", now), ("a_share", "review"))
 
     def test_cloud_close_schedule_forces_us_review(self):
-        now = datetime(2026, 7, 19, 15, 0, tzinfo=timezone.utc)
+        now = datetime(2026, 7, 20, 20, 5, tzinfo=timezone.utc)
         self.assertEqual(cloud_schedule.cycle_request("5 16 * * 1-5", now), ("us_stock", "review"))
 
-    def test_cloud_intraday_schedule_keeps_requested_market(self):
+    def test_cloud_delayed_cycle_uses_actual_session(self):
         now = datetime(2026, 7, 19, 15, 0, tzinfo=timezone.utc)
         schedule = "2,17,32,47 9-11,13-15 * * 1-5"
-        self.assertEqual(cloud_schedule.cycle_request(schedule, now), ("a_share", "cycle"))
+        self.assertEqual(cloud_schedule.cycle_request(schedule, now), ("closed", "cycle"))
+        now = datetime(2026, 12, 16, 17, 53, tzinfo=timezone.utc)
+        self.assertEqual(cloud_schedule.cycle_request(schedule, now), ("us_stock", "cycle"))
+        self.assertEqual(cloud_schedule.cycle_request(cloud_schedule.US_STOCK_REVIEW_CRON, now), ("closed", "cycle"))
+        for hour, expected in [(1, "a_share"), (4, "closed"), (13, "closed")]:
+            self.assertEqual(cloud_schedule.cycle_request(cloud_schedule.US_STOCK_CRON, now.replace(hour=hour)), (expected, "cycle"))
 
     def test_review_uses_first_history_date_after_candidate(self):
         rows = [
