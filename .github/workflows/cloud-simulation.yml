@@ -144,6 +144,11 @@ jobs:
         if: steps.market.outputs.run_cycle == 'true' && steps.cycle.outcome == 'failure'
         run: exit 1
 
+      - name: Compare historical entry filters
+        if: steps.cycle.outcome == 'success'
+        continue-on-error: true
+        run: python3 work/market-data/strategy_replay.py >> "$GITHUB_STEP_SUMMARY"
+
   publish:
     needs: simulate
     if: needs.simulate.result == 'success' && needs.simulate.outputs.publish == 'true' && github.event.repository.private == false
