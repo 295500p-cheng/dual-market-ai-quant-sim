@@ -176,6 +176,10 @@
     "close:a_share:2026-12-10",
     "close:a_share:2026-12-14",
     "close:a_share:2026-12-16",
-    "close:us_stock:2026-12-16"
-  ]
+    "close:us_stock:2026-12-16",
+    "close:a_share:2026-12-17"
+  ],
+  "heartbeat": {
+    "a_share": "2026-12-17T14:13:12.786773+00:00"
+  }
 }
