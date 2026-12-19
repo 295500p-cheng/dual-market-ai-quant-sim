@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T18:44:49",
+  "updatedAt": "2026-12-19T00:10:56",
   "status": "15天隔夜复盘已更新",
   "summary": "隔夜评分70分以上才纳入；同一交易日同一股票的15分钟重复观察只计一次。胜率只统计已复盘且结果为命中/失败的候选，待复盘不计入胜率。",
-  "window": "2026-12-04 至 2026-12-18",
+  "window": "2026-12-05 至 2026-12-19",
   "filters": [
     {
       "key": "all",
@@ -26,7 +26,7 @@
       "key": "all",
       "label": "全部隔夜候选",
       "metrics": {
-        "calls": 13,
+        "calls": 12,
         "reviewed": 0,
         "pending": 0,
         "wins": 0,
@@ -40,32 +40,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "002371",
-                "name": "北方华创",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -406,23 +380,27 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
-        }
-      ],
-      "stockRows": [
+        },
         {
-          "key": "A股|002371",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "calls": 1,
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
           "reviewed": 0,
           "pending": 0,
+          "wins": 0,
           "winRate": "暂无",
           "avgCloseReturn": "暂无",
           "avgOvernightReturn": "暂无",
           "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
+          "equity": "100.00",
+          "equityValue": 100.0
+        }
+      ],
+      "stockRows": [
         {
           "key": "A股|002594",
           "market": "A股",
@@ -527,7 +505,7 @@
       "key": "a_share",
       "label": "A股隔夜候选",
       "metrics": {
-        "calls": 13,
+        "calls": 12,
         "reviewed": 0,
         "pending": 0,
         "wins": 0,
@@ -541,32 +519,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "002371",
-                "name": "北方华创",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -907,23 +859,27 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
-        }
-      ],
-      "stockRows": [
+        },
         {
-          "key": "A股|002371",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "calls": 1,
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
           "reviewed": 0,
           "pending": 0,
+          "wins": 0,
           "winRate": "暂无",
           "avgCloseReturn": "暂无",
           "avgOvernightReturn": "暂无",
           "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
+          "equity": "100.00",
+          "equityValue": 100.0
+        }
+      ],
+      "stockRows": [
         {
           "key": "A股|002594",
           "market": "A股",
@@ -1043,24 +999,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-05",
           "stocks": {
             "total": 0,
@@ -1311,6 +1249,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "stockRows": []
@@ -1333,24 +1289,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -1618,6 +1556,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "stockRows": [
@@ -1639,495 +1595,6 @@
     }
   },
   "stocks": {
-    "A股|002371": {
-      "key": "A股|002371",
-      "market": "A股",
-      "symbol": "002371",
-      "name": "北方华创",
-      "metrics": {
-        "calls": 1,
-        "reviewed": 0,
-        "pending": 0,
-        "wins": 0,
-        "winRate": "暂无",
-        "avgCloseReturn": "暂无",
-        "avgOvernightReturn": "暂无",
-        "avgRelativeReturn": "暂无",
-        "equity": "100.00",
-        "maxDrawdown": "0.00%",
-        "bestStock": "暂无",
-        "weakStock": "暂无"
-      },
-      "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "002371",
-                "name": "北方华创",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-05",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-06",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-07",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-08",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-09",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-10",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-11",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-12",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-13",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-14",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-15",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-16",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        }
-      ],
-      "callRows": [
-        {
-          "date": "2026-12-04",
-          "time": "01:52:45",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "action": "盘中：候选观察",
-          "overnightScore": "75",
-          "recommendedPrice": "562.80",
-          "buyZone": "558.30-566.18",
-          "takeProfit": "582.50-590.94",
-          "stopLoss": "548.73",
-          "nextOpen": "541.90",
-          "nextClose": "534.00",
-          "overnightReturn": "-3.71%",
-          "closeReturn": "待复盘",
-          "relativeReturn": "-4.83%",
-          "result": "未触发",
-          "lesson": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
-        }
-      ],
-      "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "558.00",
-          "high": "570.00",
-          "low": "545.80",
-          "close": "548.87",
-          "previousClose": "549.00",
-          "changePct": "-0.02%",
-          "volume": "12428709.0",
-          "quoteTime": "2026-12-04 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-07",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "541.90",
-          "high": "558.88",
-          "low": "528.80",
-          "close": "534.00",
-          "previousClose": "548.87",
-          "changePct": "-2.71%",
-          "volume": "9585132.0",
-          "quoteTime": "2026-12-07 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-08",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "530.00",
-          "high": "549.65",
-          "low": "520.14",
-          "close": "538.16",
-          "previousClose": "534.00",
-          "changePct": "+0.78%",
-          "volume": "8184011.0",
-          "quoteTime": "2026-12-08 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-09",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "530.01",
-          "high": "539.96",
-          "low": "524.00",
-          "close": "530.98",
-          "previousClose": "538.16",
-          "changePct": "-1.33%",
-          "volume": "7447770.0",
-          "quoteTime": "2026-12-09 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-10",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "538.11",
-          "high": "584.08",
-          "low": "529.03",
-          "close": "553.49",
-          "previousClose": "530.98",
-          "changePct": "+4.24%",
-          "volume": "18034152.0",
-          "quoteTime": "2026-12-10 16:29:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-11",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "539.00",
-          "high": "541.60",
-          "low": "513.65",
-          "close": "521.99",
-          "previousClose": "553.49",
-          "changePct": "-5.69%",
-          "volume": "14376247.0",
-          "quoteTime": "2026-12-11 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-14",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "528.00",
-          "high": "529.99",
-          "low": "516.04",
-          "close": "517.01",
-          "previousClose": "521.99",
-          "changePct": "-0.95%",
-          "volume": "8041104.0",
-          "quoteTime": "2026-12-14 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-15",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "510.00",
-          "high": "568.71",
-          "low": "508.28",
-          "close": "557.70",
-          "previousClose": "517.01",
-          "changePct": "+7.87%",
-          "volume": "14611511.0",
-          "quoteTime": "2026-12-15 16:29:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-16",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "550.00",
-          "high": "576.79",
-          "low": "549.02",
-          "close": "555.51",
-          "previousClose": "557.70",
-          "changePct": "-0.39%",
-          "volume": "12656234.0",
-          "quoteTime": "2026-12-16 16:29:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-17",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "564.00",
-          "high": "565.43",
-          "low": "540.70",
-          "close": "547.47",
-          "previousClose": "555.51",
-          "changePct": "-1.45%",
-          "volume": "8266273.0",
-          "quoteTime": "2026-12-17 15:35:30",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-18",
-          "market": "A股",
-          "symbol": "002371",
-          "name": "北方华创",
-          "open": "554.10",
-          "high": "570.95",
-          "low": "551.00",
-          "close": "556.58",
-          "previousClose": "547.47",
-          "changePct": "+1.66%",
-          "volume": "9045197.0",
-          "quoteTime": "2026-12-18 15:35:30",
-          "source": "sina"
-        }
-      ]
-    },
     "A股|002594": {
       "key": "A股|002594",
       "market": "A股",
@@ -2149,24 +1616,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-05",
           "stocks": {
             "total": 0,
@@ -2418,6 +1867,24 @@
         },
         {
           "date": "2026-12-18",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -2478,21 +1945,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "002594",
-          "name": "比亚迪",
-          "open": "73.20",
-          "high": "73.93",
-          "low": "72.02",
-          "close": "72.20",
-          "previousClose": "73.57",
-          "changePct": "-1.86%",
-          "volume": "34075815.0",
-          "quoteTime": "2026-12-04 15:35:15",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -2666,24 +2118,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-05",
           "stocks": {
             "total": 0,
@@ -2950,6 +2384,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -2995,21 +2447,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "002463",
-          "name": "沪电股份",
-          "open": "92.91",
-          "high": "94.95",
-          "low": "84.68",
-          "close": "85.16",
-          "previousClose": "91.44",
-          "changePct": "-6.87%",
-          "volume": "74173275.0",
-          "quoteTime": "2026-12-04 15:36:00",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -3182,24 +2619,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -3459,6 +2878,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -3484,21 +2921,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "300274",
-          "name": "阳光电源",
-          "open": "73.39",
-          "high": "74.78",
-          "low": "69.50",
-          "close": "69.50",
-          "previousClose": "73.39",
-          "changePct": "-5.30%",
-          "volume": "55495631.0",
-          "quoteTime": "2026-12-04 15:35:45",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -3671,24 +3093,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -3948,6 +3352,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -3973,21 +3395,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "688981",
-          "name": "中芯国际",
-          "open": "132.50",
-          "high": "132.51",
-          "low": "127.01",
-          "close": "129.25",
-          "previousClose": "130.00",
-          "changePct": "-0.58%",
-          "volume": "58225089.0",
-          "quoteTime": "2026-12-04 15:34:58",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -4160,24 +3567,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -4453,6 +3842,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -4518,21 +3925,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "44.35",
-          "high": "44.77",
-          "low": "41.10",
-          "close": "41.29",
-          "previousClose": "43.68",
-          "changePct": "-5.47%",
-          "volume": "132604359.0",
-          "quoteTime": "2026-12-04 15:34:58",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -4705,24 +4097,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -4990,6 +4364,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -5035,21 +4427,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "83.91",
-          "high": "90.54",
-          "low": "83.10",
-          "close": "85.92",
-          "previousClose": "82.98",
-          "changePct": "+3.54%",
-          "volume": "37973244.0",
-          "quoteTime": "2026-12-04 15:34:58",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
@@ -5222,24 +4599,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-04",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-05",
           "stocks": {
@@ -5499,6 +4858,24 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2026-12-19",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "callRows": [
@@ -5524,21 +4901,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-04",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "25.10",
-          "high": "25.10",
-          "low": "23.82",
-          "close": "24.05",
-          "previousClose": "24.70",
-          "changePct": "-2.63%",
-          "volume": "238345620.0",
-          "quoteTime": "2026-12-04 15:34:58",
-          "source": "sina"
-        },
         {
           "date": "2026-12-07",
           "market": "A股",
