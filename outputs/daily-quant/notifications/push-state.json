@@ -1,6 +1,5 @@
 {
   "sent": [
-    "failure:us_stock:2026-08-08",
     "close:a_share:2026-08-10",
     "close:us_stock:2026-08-10",
     "close:a_share:2026-08-11",
@@ -179,10 +178,11 @@
     "close:a_share:2026-12-17",
     "close:us_stock:2026-12-17",
     "close:a_share:2026-12-18",
-    "close:us_stock:2026-12-18"
+    "close:us_stock:2026-12-18",
+    "close:us_stock:2026-12-21"
   ],
   "heartbeat": {
     "a_share": "2026-12-18T13:45:47.812145+00:00",
-    "us_stock": "2026-12-21T16:47:16.669115+00:00"
+    "us_stock": "2026-12-22T02:35:26.506817+00:00"
   }
 }
