@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:08:25",
+  "updatedAt": "2026-12-23T06:58:33",
   "status": "模拟交易汇总，不是真实账户报表",
   "summary": "成交胜率按实际模拟平仓逐笔计算；候选复盘按交易日、市场和股票去重，同一股票的15分钟重复观察不重复计数。",
   "periods": [
@@ -8,9 +8,9 @@
       "label": "近7天",
       "period": "2026-12-17 至 2026-12-23",
       "metrics": {
-        "calls": 26,
+        "calls": 31,
         "reviewed": 0,
-        "pending": 3,
+        "pending": 8,
         "winRate": "暂无",
         "candidateWinRate": "暂无",
         "executionTrades": 0,
@@ -22,16 +22,16 @@
         "avgOvernightReturn": "暂无",
         "avgRelativeReturn": "暂无",
         "bestStrategy": "暂无",
-        "signals": 44,
+        "signals": 49,
         "buys": 0,
         "exits": 0,
         "holding": 0,
-        "waiting": 18
+        "waiting": 23
       },
       "marketRows": [
         {
           "market": "A股",
-          "calls": 8,
+          "calls": 13,
           "reviewed": 0,
           "winRate": "暂无",
           "avgStockReturn": "暂无",
@@ -54,9 +54,9 @@
       "label": "本月",
       "period": "2026-12-01 至 2026-12-23",
       "metrics": {
-        "calls": 75,
+        "calls": 80,
         "reviewed": 0,
-        "pending": 3,
+        "pending": 8,
         "winRate": "暂无",
         "candidateWinRate": "暂无",
         "executionTrades": 0,
@@ -68,16 +68,16 @@
         "avgOvernightReturn": "暂无",
         "avgRelativeReturn": "暂无",
         "bestStrategy": "暂无",
-        "signals": 98,
+        "signals": 103,
         "buys": 0,
         "exits": 0,
         "holding": 0,
-        "waiting": 32
+        "waiting": 37
       },
       "marketRows": [
         {
           "market": "A股",
-          "calls": 47,
+          "calls": 52,
           "reviewed": 0,
           "winRate": "暂无",
           "avgStockReturn": "暂无",
