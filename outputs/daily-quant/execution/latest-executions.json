@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:48:15",
+  "updatedAt": "2026-12-23T19:52:55",
   "status": "自动执行模拟，不是真实交易",
   "note": "仅按策略信号生成模拟买入、止盈、止损和持有记录；未连接券商，不会真实下单。",
   "metrics": {
@@ -10,46 +10,6 @@
     "dataMissing": 5
   },
   "rows": [
-    {
-      "signal_id": "2026-12-23T14:45:14|美股|AVGO",
-      "updated_at": "2026-12-23T14:45:14",
-      "market": "美股",
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "action": "盘中：强势观察",
-      "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-23T14:45:06+00:00",
-      "current_price": "395.50",
-      "buy_zone": "392.34-397.87",
-      "entry_status": "等待触发",
-      "entry_price": "",
-      "take_profit": "409.34-415.28",
-      "stop_loss": "385.61",
-      "exit_status": "未执行",
-      "exit_price": "",
-      "result_return": "",
-      "risk_note": "高风险强势信号只保留观察，不自动模拟买入。"
-    },
-    {
-      "signal_id": "2026-12-23T14:45:14|美股|NVDA",
-      "updated_at": "2026-12-23T14:45:14",
-      "market": "美股",
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "action": "盘中：边缘观察",
-      "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-23T14:45:07+00:00",
-      "current_price": "135.86",
-      "buy_zone": "134.77-136.68",
-      "entry_status": "等待触发",
-      "entry_price": "",
-      "take_profit": "140.62-144.69",
-      "stop_loss": "131.10",
-      "exit_status": "未执行",
-      "exit_price": "",
-      "result_return": "",
-      "risk_note": "美股仅允许强势观察信号自动模拟买入，普通候选和边缘候选只跟踪。"
-    },
     {
       "signal_id": "2026-12-23T14:48:15|A股|600036",
       "updated_at": "2026-12-23T14:48:15",
@@ -149,6 +109,46 @@
       "exit_price": "",
       "result_return": "",
       "risk_note": "缺少当日可核验行情或买入区，不能模拟成交；不会使用旧推荐价格推算成交。"
+    },
+    {
+      "signal_id": "2026-12-23T19:52:55|美股|AVGO",
+      "updated_at": "2026-12-23T19:52:55",
+      "market": "美股",
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "action": "盘中：强势观察",
+      "source_status": "开盘后可核验行情候选",
+      "quote_time": "2026-12-23T19:52:48+00:00",
+      "current_price": "396.50",
+      "buy_zone": "393.32-398.87",
+      "entry_status": "等待触发",
+      "entry_price": "",
+      "take_profit": "410.37-416.32",
+      "stop_loss": "386.58",
+      "exit_status": "未执行",
+      "exit_price": "",
+      "result_return": "",
+      "risk_note": "高风险强势信号只保留观察，不自动模拟买入。"
+    },
+    {
+      "signal_id": "2026-12-23T19:52:55|美股|NVDA",
+      "updated_at": "2026-12-23T19:52:55",
+      "market": "美股",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "action": "盘中：高风险强势观察",
+      "source_status": "开盘后可核验行情候选",
+      "quote_time": "2026-12-23T19:52:48+00:00",
+      "current_price": "139.28",
+      "buy_zone": "138.17-140.12",
+      "entry_status": "等待触发",
+      "entry_price": "",
+      "take_profit": "144.16-148.34",
+      "stop_loss": "134.41",
+      "exit_status": "未执行",
+      "exit_price": "",
+      "result_return": "",
+      "risk_note": "高风险强势信号只保留观察，不自动模拟买入。"
     }
   ]
 }
