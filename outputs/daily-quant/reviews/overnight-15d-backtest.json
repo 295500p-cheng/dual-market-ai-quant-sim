@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:14:27",
+  "updatedAt": "2026-12-24T14:46:50",
   "status": "15天隔夜复盘已更新",
   "summary": "隔夜评分70分以上才纳入；同一交易日同一股票的15分钟重复观察只计一次。胜率只统计已复盘且结果为命中/失败的候选，待复盘不计入胜率。",
   "window": "2026-12-10 至 2026-12-24",
@@ -2110,6 +2110,21 @@
           "volume": "15923643.0",
           "quoteTime": "2026-12-23 15:35:15",
           "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "002594",
+          "name": "比亚迪",
+          "open": "74.90",
+          "high": "75.21",
+          "low": "74.00",
+          "close": "74.24",
+          "previousClose": "74.95",
+          "changePct": "-0.95%",
+          "volume": "15937575.0",
+          "quoteTime": "2026-12-24 15:35:15",
+          "source": "sina"
         }
       ]
     },
@@ -2569,6 +2584,21 @@
           "volume": "35378369.0",
           "quoteTime": "2026-12-23 15:35:00",
           "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "300274",
+          "name": "阳光电源",
+          "open": "65.97",
+          "high": "69.20",
+          "low": "65.51",
+          "close": "66.39",
+          "previousClose": "65.20",
+          "changePct": "+1.83%",
+          "volume": "58643543.0",
+          "quoteTime": "2026-12-24 15:35:45",
+          "source": "sina"
         }
       ]
     },
@@ -3027,6 +3057,21 @@
           "changePct": "-3.67%",
           "volume": "33122288.0",
           "quoteTime": "2026-12-23 15:34:59",
+          "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "688981",
+          "name": "中芯国际",
+          "open": "111.62",
+          "high": "113.59",
+          "low": "109.50",
+          "close": "113.50",
+          "previousClose": "111.60",
+          "changePct": "+1.70%",
+          "volume": "30630174.0",
+          "quoteTime": "2026-12-24 15:34:58",
           "source": "sina"
         }
       ]
@@ -3543,6 +3588,21 @@
           "volume": "76881883.0",
           "quoteTime": "2026-12-23 15:34:59",
           "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "601138",
+          "name": "工业富联",
+          "open": "36.95",
+          "high": "37.15",
+          "low": "36.35",
+          "close": "36.65",
+          "previousClose": "36.44",
+          "changePct": "+0.58%",
+          "volume": "56653918.0",
+          "quoteTime": "2026-12-24 15:34:58",
+          "source": "sina"
         }
       ]
     },
@@ -4030,6 +4090,21 @@
           "volume": "10884698.0",
           "quoteTime": "2026-12-23 15:34:59",
           "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "603501",
+          "name": "豪威集团",
+          "open": "80.00",
+          "high": "81.25",
+          "low": "79.37",
+          "close": "79.68",
+          "previousClose": "80.43",
+          "changePct": "-0.93%",
+          "volume": "7525880.0",
+          "quoteTime": "2026-12-24 15:34:58",
+          "source": "sina"
         }
       ]
     },
@@ -4489,6 +4564,21 @@
           "volume": "82358899.0",
           "quoteTime": "2026-12-23 15:35:00",
           "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "002463",
+          "name": "沪电股份",
+          "open": "68.50",
+          "high": "69.24",
+          "low": "67.02",
+          "close": "68.59",
+          "previousClose": "67.95",
+          "changePct": "+0.94%",
+          "volume": "52113826.0",
+          "quoteTime": "2026-12-24 15:35:00",
+          "source": "sina"
         }
       ]
     },
@@ -4947,6 +5037,21 @@
           "changePct": "+0.32%",
           "volume": "189960824.0",
           "quoteTime": "2026-12-23 15:34:59",
+          "source": "sina"
+        },
+        {
+          "date": "2026-12-24",
+          "market": "A股",
+          "symbol": "601899",
+          "name": "紫金矿业",
+          "open": "24.90",
+          "high": "25.08",
+          "low": "24.70",
+          "close": "25.06",
+          "previousClose": "24.86",
+          "changePct": "+0.80%",
+          "volume": "126856969.0",
+          "quoteTime": "2026-12-24 15:34:58",
           "source": "sina"
         }
       ]

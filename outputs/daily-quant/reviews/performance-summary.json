@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:14:27",
+  "updatedAt": "2026-12-24T14:46:50",
   "status": "模拟交易汇总，不是真实账户报表",
   "summary": "成交胜率按实际模拟平仓逐笔计算；候选复盘按交易日、市场和股票去重，同一股票的15分钟重复观察不重复计数。",
   "periods": [
@@ -10,7 +10,7 @@
       "metrics": {
         "calls": 23,
         "reviewed": 0,
-        "pending": 7,
+        "pending": 2,
         "winRate": "暂无",
         "candidateWinRate": "暂无",
         "executionTrades": 0,
@@ -22,7 +22,7 @@
         "avgOvernightReturn": "暂无",
         "avgRelativeReturn": "暂无",
         "bestStrategy": "暂无",
-        "signals": 40,
+        "signals": 45,
         "buys": 0,
         "exits": 0,
         "holding": 0,
@@ -56,7 +56,7 @@
       "metrics": {
         "calls": 82,
         "reviewed": 0,
-        "pending": 7,
+        "pending": 2,
         "winRate": "暂无",
         "candidateWinRate": "暂无",
         "executionTrades": 0,
@@ -68,7 +68,7 @@
         "avgOvernightReturn": "暂无",
         "avgRelativeReturn": "暂无",
         "bestStrategy": "暂无",
-        "signals": 107,
+        "signals": 112,
         "buys": 0,
         "exits": 0,
         "holding": 0,
