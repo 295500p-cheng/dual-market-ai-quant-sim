@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T19:53:47",
+  "updatedAt": "2026-12-25T01:08:58",
   "status": "自动记录，不用手记",
   "summary": "每次推荐会自动进入台账；第二天复盘面板会显示涨跌、隔夜收益、是否命中和优化结论。",
   "metrics": {
     "tracked": 30,
-    "pending": 7,
+    "pending": 5,
     "holding": 0,
-    "reviewed": 19
+    "reviewed": 21
   },
   "rows": [
     {
@@ -125,9 +125,9 @@
       "stopLoss": "134.41",
       "execution": "等待触发",
       "executionExit": "未执行",
-      "reviewStatus": "待复盘",
-      "status": "已有次日行情，等待复盘脚本确认",
-      "nextAction": "运行复盘后会写入涨跌、隔夜收益和结论。"
+      "reviewStatus": "已复盘",
+      "status": "未触发",
+      "nextAction": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
     },
     {
       "date": "2026-12-23",
@@ -145,9 +145,9 @@
       "stopLoss": "386.58",
       "execution": "等待触发",
       "executionExit": "未执行",
-      "reviewStatus": "待复盘",
-      "status": "已有次日行情，等待复盘脚本确认",
-      "nextAction": "运行复盘后会写入涨跌、隔夜收益和结论。"
+      "reviewStatus": "已复盘",
+      "status": "未触发",
+      "nextAction": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
     },
     {
       "date": "2026-12-23",
