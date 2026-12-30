@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T15:43:23",
+  "updatedAt": "2026-12-30T01:47:40",
   "status": "等待本周模拟平仓",
-  "period": "2026-12-23 至 2026-12-29",
+  "period": "2026-12-24 至 2026-12-30",
   "summary": "本周暂无实际模拟平仓，已有 0 条候选等待复盘。",
   "metrics": {
     "reviewedTrades": 0,
@@ -17,11 +17,11 @@
     "executionRealizedPnl": "暂无",
     "bestBucket": "暂无",
     "weakBucket": "暂无",
-    "executionSignals": 30,
+    "executionSignals": 21,
     "executionBuys": 0,
     "executionExits": 0,
     "executionHolding": 0,
-    "executionWaiting": 7
+    "executionWaiting": 5
   },
   "marketRows": [
     {
