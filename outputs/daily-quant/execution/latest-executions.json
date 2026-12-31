@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T20:38:58",
+  "updatedAt": "2026-12-31T01:32:39",
   "status": "自动执行模拟，不是真实交易",
   "note": "仅按策略信号生成模拟买入、止盈、止损和持有记录；未连接券商，不会真实下单。",
   "metrics": {
     "signals": 6,
     "triggered": 0,
     "exited": 0,
-    "waiting": 1,
-    "dataMissing": 5
+    "waiting": 0,
+    "dataMissing": 6
   },
   "rows": [
     {
@@ -111,24 +111,24 @@
       "risk_note": "缺少当日可核验行情或买入区，不能模拟成交；不会使用旧推荐价格推算成交。"
     },
     {
-      "signal_id": "2026-12-30T20:38:58|美股|PLTR",
-      "updated_at": "2026-12-30T20:38:58",
+      "signal_id": "2026-12-31T01:32:39|美股|PLTR",
+      "updated_at": "2026-12-31T01:32:39",
       "market": "美股",
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
       "action": "盘中：边缘观察",
       "source_status": "开盘后可核验行情候选",
-      "quote_time": "2026-12-30T20:38:56+00:00",
-      "current_price": "212.13",
+      "quote_time": "2026-12-30T21:00:00+00:00",
+      "current_price": "",
       "buy_zone": "210.44-213.41",
-      "entry_status": "等待触发",
+      "entry_status": "数据不足",
       "entry_price": "",
       "take_profit": "219.56-225.92",
       "stop_loss": "204.71",
       "exit_status": "未执行",
       "exit_price": "",
       "result_return": "",
-      "risk_note": "美股仅允许强势观察信号自动模拟买入，普通候选和边缘候选只跟踪。"
+      "risk_note": "缺少当日可核验行情或买入区，不能模拟成交；不会使用旧推荐价格推算成交。"
     }
   ]
 }
