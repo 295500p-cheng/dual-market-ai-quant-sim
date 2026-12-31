@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T20:38:58",
+  "updatedAt": "2026-12-31T20:51:26",
   "scoredCount": 41,
   "target": "us_stock",
   "aShareCandidates": 5,
-  "usStockCandidates": 1,
+  "usStockCandidates": 0,
   "top": {
     "a_share": [
       {
@@ -152,36 +152,6 @@
         }
       }
     ],
-    "us_stock": [
-      {
-        "market": "美股",
-        "symbol": "PLTR",
-        "name": "Palantir Technologies Inc.",
-        "benchmark": "QQQ",
-        "sourceTimestamp": "2026-12-30T20:38:56+00:00",
-        "rank": 1,
-        "action": "盘中：边缘观察",
-        "currentPrice": "当前 212.13",
-        "buyZone": "210.44-213.41",
-        "takeProfit": "219.56-225.92",
-        "stopLoss": "204.71",
-        "sellRule": "跌破观察区下沿、弱于基准、板块转弱或出现公告/新闻风险",
-        "dayScore": 72,
-        "overnightScore": 30,
-        "overnightView": "收盘前仍强于基准且无事件风险时，才进入隔夜观察",
-        "logic": "AI软件/数据分析；相对基准 2.498%。",
-        "risk": "高风险；估值;财报跳空;高波动",
-        "scoreBreakdown": {
-          "trend_score": 16,
-          "volume_price_score": 14,
-          "relative_strength_score": 17,
-          "relative_return": 2.498,
-          "sector_sync_score": 15,
-          "event_risk_score": 4,
-          "overnight_fit_score": 6,
-          "total_score": 72
-        }
-      }
-    ]
+    "us_stock": []
   }
 }
