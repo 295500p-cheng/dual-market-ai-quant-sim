@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T20:51:27",
+  "updatedAt": "2027-01-01T15:45:05",
   "status": "15天隔夜复盘已更新",
   "summary": "隔夜评分70分以上才纳入；同一交易日同一股票的15分钟重复观察只计一次。胜率只统计已复盘且结果为命中/失败的候选，待复盘不计入胜率。",
-  "window": "2026-12-17 至 2026-12-31",
+  "window": "2026-12-18 至 2027-01-01",
   "filters": [
     {
       "key": "all",
@@ -26,7 +26,7 @@
       "key": "all",
       "label": "全部隔夜候选",
       "metrics": {
-        "calls": 5,
+        "calls": 2,
         "reviewed": 0,
         "pending": 0,
         "wins": 0,
@@ -40,46 +40,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 3,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "603501",
-                "name": "豪威集团",
-                "overnightScore": "75",
-                "result": "未触发"
-              },
-              {
-                "market": "A股",
-                "symbol": "601899",
-                "name": "紫金矿业",
-                "overnightScore": "75",
-                "result": "未触发"
-              },
-              {
-                "market": "A股",
-                "symbol": "601138",
-                "name": "工业富联",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 3,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-18",
           "stocks": {
@@ -347,51 +307,27 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
       "stockRows": [
-        {
-          "key": "A股|603501",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
-        {
-          "key": "A股|601899",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
-        {
-          "key": "A股|601138",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
         {
           "key": "美股|AVGO",
           "market": "美股",
@@ -412,7 +348,7 @@
       "key": "a_share",
       "label": "A股隔夜候选",
       "metrics": {
-        "calls": 3,
+        "calls": 0,
         "reviewed": 0,
         "pending": 0,
         "wins": 0,
@@ -426,46 +362,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 3,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "603501",
-                "name": "豪威集团",
-                "overnightScore": "75",
-                "result": "未触发"
-              },
-              {
-                "market": "A股",
-                "symbol": "601899",
-                "name": "紫金矿业",
-                "overnightScore": "75",
-                "result": "未触发"
-              },
-              {
-                "market": "A股",
-                "symbol": "601138",
-                "name": "工业富联",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 3,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-18",
           "stocks": {
@@ -717,52 +613,27 @@
           "avgRelativeReturn": "暂无",
           "equity": "100.00",
           "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
         }
       ],
-      "stockRows": [
-        {
-          "key": "A股|603501",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
-        {
-          "key": "A股|601899",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        },
-        {
-          "key": "A股|601138",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "latestResult": "未触发"
-        }
-      ]
+      "stockRows": []
     },
     "us_stock": {
       "key": "us_stock",
@@ -783,24 +654,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-18",
           "stocks": {
             "total": 0,
@@ -1052,6 +905,24 @@
         },
         {
           "date": "2026-12-31",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-01",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -1105,24 +976,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-18",
           "stocks": {
             "total": 0,
@@ -1374,6 +1227,24 @@
         },
         {
           "date": "2026-12-31",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-01",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -1410,1383 +1281,6 @@
     }
   },
   "stocks": {
-    "A股|603501": {
-      "key": "A股|603501",
-      "market": "A股",
-      "symbol": "603501",
-      "name": "豪威集团",
-      "metrics": {
-        "calls": 1,
-        "reviewed": 0,
-        "pending": 0,
-        "wins": 0,
-        "winRate": "暂无",
-        "avgCloseReturn": "暂无",
-        "avgOvernightReturn": "暂无",
-        "avgRelativeReturn": "暂无",
-        "equity": "100.00",
-        "maxDrawdown": "0.00%",
-        "bestStock": "暂无",
-        "weakStock": "暂无"
-      },
-      "dailyRows": [
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "603501",
-                "name": "豪威集团",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-19",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-20",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-21",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-22",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-23",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-24",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-25",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-26",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-27",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-28",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-29",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-30",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-31",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        }
-      ],
-      "callRows": [
-        {
-          "date": "2026-12-17",
-          "time": "06:59:24",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "action": "盘中：强势观察",
-          "overnightScore": "75",
-          "recommendedPrice": "82.42",
-          "buyZone": "81.76-82.91",
-          "takeProfit": "85.30-86.54",
-          "stopLoss": "80.36",
-          "nextOpen": "83.42",
-          "nextClose": "80.08",
-          "overnightReturn": "+1.21%",
-          "closeReturn": "待复盘",
-          "relativeReturn": "-2.79%",
-          "result": "未触发",
-          "lesson": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
-        }
-      ],
-      "priceRows": [
-        {
-          "date": "2026-12-17",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "80.24",
-          "high": "83.98",
-          "low": "79.19",
-          "close": "82.43",
-          "previousClose": "79.20",
-          "changePct": "+4.08%",
-          "volume": "27007784.0",
-          "quoteTime": "2026-12-17 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-18",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "83.42",
-          "high": "83.58",
-          "low": "79.31",
-          "close": "80.08",
-          "previousClose": "82.43",
-          "changePct": "-2.85%",
-          "volume": "15364602.0",
-          "quoteTime": "2026-12-18 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-22",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "82.98",
-          "high": "83.60",
-          "low": "81.87",
-          "close": "82.21",
-          "previousClose": "82.99",
-          "changePct": "-0.94%",
-          "volume": "10080425.0",
-          "quoteTime": "2026-12-22 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-23",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "81.74",
-          "high": "82.83",
-          "low": "79.80",
-          "close": "80.43",
-          "previousClose": "82.21",
-          "changePct": "-2.17%",
-          "volume": "10884698.0",
-          "quoteTime": "2026-12-23 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-24",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "80.00",
-          "high": "81.25",
-          "low": "79.37",
-          "close": "79.68",
-          "previousClose": "80.43",
-          "changePct": "-0.93%",
-          "volume": "7525880.0",
-          "quoteTime": "2026-12-24 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-25",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "79.16",
-          "high": "79.56",
-          "low": "75.02",
-          "close": "75.71",
-          "previousClose": "79.68",
-          "changePct": "-4.98%",
-          "volume": "10861148.0",
-          "quoteTime": "2026-12-25 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-29",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "75.29",
-          "high": "75.99",
-          "low": "74.18",
-          "close": "74.41",
-          "previousClose": "75.15",
-          "changePct": "-0.98%",
-          "volume": "6448779.0",
-          "quoteTime": "2026-12-29 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-30",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "74.22",
-          "high": "75.60",
-          "low": "72.63",
-          "close": "74.89",
-          "previousClose": "74.41",
-          "changePct": "+0.65%",
-          "volume": "11860888.0",
-          "quoteTime": "2026-12-30 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-31",
-          "market": "A股",
-          "symbol": "603501",
-          "name": "豪威集团",
-          "open": "74.92",
-          "high": "77.10",
-          "low": "74.85",
-          "close": "75.90",
-          "previousClose": "74.89",
-          "changePct": "+1.35%",
-          "volume": "7948468.0",
-          "quoteTime": "2026-12-31 15:34:58",
-          "source": "sina"
-        }
-      ]
-    },
-    "A股|601899": {
-      "key": "A股|601899",
-      "market": "A股",
-      "symbol": "601899",
-      "name": "紫金矿业",
-      "metrics": {
-        "calls": 1,
-        "reviewed": 0,
-        "pending": 0,
-        "wins": 0,
-        "winRate": "暂无",
-        "avgCloseReturn": "暂无",
-        "avgOvernightReturn": "暂无",
-        "avgRelativeReturn": "暂无",
-        "equity": "100.00",
-        "maxDrawdown": "0.00%",
-        "bestStock": "暂无",
-        "weakStock": "暂无"
-      },
-      "dailyRows": [
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "601899",
-                "name": "紫金矿业",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-19",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-20",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-21",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-22",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-23",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-24",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-25",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-26",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-27",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-28",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-29",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-30",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-31",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        }
-      ],
-      "callRows": [
-        {
-          "date": "2026-12-17",
-          "time": "06:59:24",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "action": "盘中：强势观察",
-          "overnightScore": "75",
-          "recommendedPrice": "25.23",
-          "buyZone": "25.03-25.38",
-          "takeProfit": "26.11-26.49",
-          "stopLoss": "24.60",
-          "nextOpen": "25.26",
-          "nextClose": "25.04",
-          "overnightReturn": "+0.12%",
-          "closeReturn": "待复盘",
-          "relativeReturn": "-0.70%",
-          "result": "未触发",
-          "lesson": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
-        }
-      ],
-      "priceRows": [
-        {
-          "date": "2026-12-17",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.58",
-          "high": "25.25",
-          "low": "24.55",
-          "close": "25.25",
-          "previousClose": "24.65",
-          "changePct": "+2.43%",
-          "volume": "174859613.0",
-          "quoteTime": "2026-12-17 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-18",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "25.26",
-          "high": "25.37",
-          "low": "24.88",
-          "close": "25.04",
-          "previousClose": "25.25",
-          "changePct": "-0.83%",
-          "volume": "120320666.0",
-          "quoteTime": "2026-12-18 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-22",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.61",
-          "high": "24.94",
-          "low": "24.48",
-          "close": "24.78",
-          "previousClose": "24.78",
-          "changePct": "0.00%",
-          "volume": "114404279.0",
-          "quoteTime": "2026-12-22 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-23",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.77",
-          "high": "25.32",
-          "low": "24.64",
-          "close": "24.86",
-          "previousClose": "24.78",
-          "changePct": "+0.32%",
-          "volume": "189960824.0",
-          "quoteTime": "2026-12-23 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-24",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.90",
-          "high": "25.08",
-          "low": "24.70",
-          "close": "25.06",
-          "previousClose": "24.86",
-          "changePct": "+0.80%",
-          "volume": "126856969.0",
-          "quoteTime": "2026-12-24 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-25",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.93",
-          "high": "25.14",
-          "low": "24.82",
-          "close": "24.86",
-          "previousClose": "25.06",
-          "changePct": "-0.80%",
-          "volume": "73313928.0",
-          "quoteTime": "2026-12-25 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-29",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.64",
-          "high": "24.84",
-          "low": "24.30",
-          "close": "24.50",
-          "previousClose": "24.58",
-          "changePct": "-0.33%",
-          "volume": "123877258.0",
-          "quoteTime": "2026-12-29 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-30",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.15",
-          "high": "25.03",
-          "low": "24.12",
-          "close": "24.84",
-          "previousClose": "24.50",
-          "changePct": "+1.39%",
-          "volume": "168942595.0",
-          "quoteTime": "2026-12-30 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-31",
-          "market": "A股",
-          "symbol": "601899",
-          "name": "紫金矿业",
-          "open": "24.70",
-          "high": "27.19",
-          "low": "24.54",
-          "close": "27.05",
-          "previousClose": "24.84",
-          "changePct": "+8.90%",
-          "volume": "493188102.0",
-          "quoteTime": "2026-12-31 15:34:58",
-          "source": "sina"
-        }
-      ]
-    },
-    "A股|601138": {
-      "key": "A股|601138",
-      "market": "A股",
-      "symbol": "601138",
-      "name": "工业富联",
-      "metrics": {
-        "calls": 1,
-        "reviewed": 0,
-        "pending": 0,
-        "wins": 0,
-        "winRate": "暂无",
-        "avgCloseReturn": "暂无",
-        "avgOvernightReturn": "暂无",
-        "avgRelativeReturn": "暂无",
-        "equity": "100.00",
-        "maxDrawdown": "0.00%",
-        "bestStock": "暂无",
-        "weakStock": "暂无"
-      },
-      "dailyRows": [
-        {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 1,
-            "more": 0,
-            "items": [
-              {
-                "market": "A股",
-                "symbol": "601138",
-                "name": "工业富联",
-                "overnightScore": "75",
-                "result": "未触发"
-              }
-            ]
-          },
-          "calls": 1,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-19",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-20",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-21",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-22",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-23",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-24",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-25",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-26",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-27",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-28",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-29",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-30",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
-          "date": "2026-12-31",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        }
-      ],
-      "callRows": [
-        {
-          "date": "2026-12-17",
-          "time": "06:59:24",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "action": "盘中：强势观察",
-          "overnightScore": "75",
-          "recommendedPrice": "38.68",
-          "buyZone": "38.37-38.91",
-          "takeProfit": "40.03-40.61",
-          "stopLoss": "37.71",
-          "nextOpen": "39.89",
-          "nextClose": "38.38",
-          "overnightReturn": "+3.13%",
-          "closeReturn": "待复盘",
-          "relativeReturn": "-1.06%",
-          "result": "未触发",
-          "lesson": "模拟执行未进入买入观察区，不计入胜率；继续检验观察区是否过窄。"
-        }
-      ],
-      "priceRows": [
-        {
-          "date": "2026-12-17",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "38.14",
-          "high": "39.50",
-          "low": "38.14",
-          "close": "38.68",
-          "previousClose": "37.77",
-          "changePct": "+2.41%",
-          "volume": "146719745.0",
-          "quoteTime": "2026-12-17 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-18",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "39.89",
-          "high": "39.96",
-          "low": "38.17",
-          "close": "38.38",
-          "previousClose": "38.68",
-          "changePct": "-0.78%",
-          "volume": "108625528.0",
-          "quoteTime": "2026-12-18 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-22",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "38.70",
-          "high": "39.35",
-          "low": "37.34",
-          "close": "37.42",
-          "previousClose": "38.99",
-          "changePct": "-4.03%",
-          "volume": "99110873.0",
-          "quoteTime": "2026-12-22 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-23",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "37.23",
-          "high": "37.58",
-          "low": "36.19",
-          "close": "36.44",
-          "previousClose": "37.42",
-          "changePct": "-2.62%",
-          "volume": "76881883.0",
-          "quoteTime": "2026-12-23 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-24",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "36.95",
-          "high": "37.15",
-          "low": "36.35",
-          "close": "36.65",
-          "previousClose": "36.44",
-          "changePct": "+0.58%",
-          "volume": "56653918.0",
-          "quoteTime": "2026-12-24 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-25",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "36.37",
-          "high": "36.61",
-          "low": "35.20",
-          "close": "35.36",
-          "previousClose": "36.65",
-          "changePct": "-3.52%",
-          "volume": "75594973.0",
-          "quoteTime": "2026-12-25 15:34:58",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-29",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "35.51",
-          "high": "36.16",
-          "low": "35.00",
-          "close": "35.34",
-          "previousClose": "35.20",
-          "changePct": "+0.40%",
-          "volume": "95254542.0",
-          "quoteTime": "2026-12-29 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-30",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "35.00",
-          "high": "35.45",
-          "low": "34.64",
-          "close": "35.19",
-          "previousClose": "35.34",
-          "changePct": "-0.42%",
-          "volume": "61587761.0",
-          "quoteTime": "2026-12-30 15:34:59",
-          "source": "sina"
-        },
-        {
-          "date": "2026-12-31",
-          "market": "A股",
-          "symbol": "601138",
-          "name": "工业富联",
-          "open": "35.00",
-          "high": "35.67",
-          "low": "34.98",
-          "close": "35.58",
-          "previousClose": "35.19",
-          "changePct": "+1.11%",
-          "volume": "68922028.0",
-          "quoteTime": "2026-12-31 15:34:58",
-          "source": "sina"
-        }
-      ]
-    },
     "美股|AVGO": {
       "key": "美股|AVGO",
       "market": "美股",
@@ -2808,24 +1302,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-17",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-18",
           "stocks": {
             "total": 0,
@@ -3077,6 +1553,24 @@
         },
         {
           "date": "2026-12-31",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-01",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -3137,21 +1631,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-17",
-          "market": "美股",
-          "symbol": "AVGO",
-          "name": "Broadcom Inc.",
-          "open": "369.91",
-          "high": "389.64",
-          "low": "368.00",
-          "close": "389.05",
-          "previousClose": "360.68",
-          "changePct": "+7.87%",
-          "volume": "41039347.0",
-          "quoteTime": "2026-12-17T21:00:01+00:00",
-          "source": "yahoo_chart"
-        },
         {
           "date": "2026-12-18",
           "market": "美股",
