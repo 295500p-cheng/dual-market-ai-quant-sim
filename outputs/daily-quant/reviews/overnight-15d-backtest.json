@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T15:45:05",
+  "updatedAt": "2027-01-02T01:51:16",
   "status": "15天隔夜复盘已更新",
   "summary": "隔夜评分70分以上才纳入；同一交易日同一股票的15分钟重复观察只计一次。胜率只统计已复盘且结果为命中/失败的候选，待复盘不计入胜率。",
-  "window": "2026-12-18 至 2027-01-01",
+  "window": "2026-12-19 至 2027-01-02",
   "filters": [
     {
       "key": "all",
@@ -40,24 +40,6 @@
         "weakStock": "暂无"
       },
       "dailyRows": [
-        {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
         {
           "date": "2026-12-19",
           "stocks": {
@@ -310,6 +292,24 @@
         },
         {
           "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-02",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -363,24 +363,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-19",
           "stocks": {
             "total": 0,
@@ -616,6 +598,24 @@
         },
         {
           "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-02",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -654,24 +654,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-19",
           "stocks": {
             "total": 0,
@@ -923,6 +905,24 @@
         },
         {
           "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-02",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -976,24 +976,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-19",
           "stocks": {
             "total": 0,
@@ -1245,6 +1227,24 @@
         },
         {
           "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-02",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -1302,24 +1302,6 @@
       },
       "dailyRows": [
         {
-          "date": "2026-12-18",
-          "stocks": {
-            "total": 0,
-            "more": 0,
-            "items": []
-          },
-          "calls": 0,
-          "reviewed": 0,
-          "pending": 0,
-          "wins": 0,
-          "winRate": "暂无",
-          "avgCloseReturn": "暂无",
-          "avgOvernightReturn": "暂无",
-          "avgRelativeReturn": "暂无",
-          "equity": "100.00",
-          "equityValue": 100.0
-        },
-        {
           "date": "2026-12-19",
           "stocks": {
             "total": 0,
@@ -1571,6 +1553,24 @@
         },
         {
           "date": "2027-01-01",
+          "stocks": {
+            "total": 0,
+            "more": 0,
+            "items": []
+          },
+          "calls": 0,
+          "reviewed": 0,
+          "pending": 0,
+          "wins": 0,
+          "winRate": "暂无",
+          "avgCloseReturn": "暂无",
+          "avgOvernightReturn": "暂无",
+          "avgRelativeReturn": "暂无",
+          "equity": "100.00",
+          "equityValue": 100.0
+        },
+        {
+          "date": "2027-01-02",
           "stocks": {
             "total": 0,
             "more": 0,
@@ -1631,21 +1631,6 @@
         }
       ],
       "priceRows": [
-        {
-          "date": "2026-12-18",
-          "market": "美股",
-          "symbol": "AVGO",
-          "name": "Broadcom Inc.",
-          "open": "385.40",
-          "high": "395.00",
-          "low": "381.96",
-          "close": "391.05",
-          "previousClose": "389.05",
-          "changePct": "+0.51%",
-          "volume": "99068580.0",
-          "quoteTime": "2026-12-18T21:00:01+00:00",
-          "source": "yahoo_chart"
-        },
         {
           "date": "2026-12-21",
           "market": "美股",
@@ -1758,12 +1743,12 @@
           "name": "Broadcom Inc.",
           "open": "390.65",
           "high": "391.85",
-          "low": "385.29",
-          "close": "385.58",
+          "low": "385.26",
+          "close": "386.85",
           "previousClose": "393.69",
-          "changePct": "-2.06%",
-          "volume": "8457988.0",
-          "quoteTime": "2026-12-31T20:51:24+00:00",
+          "changePct": "-1.74%",
+          "volume": "14133989.0",
+          "quoteTime": "2026-12-31T21:00:01+00:00",
           "source": "yahoo_chart"
         }
       ]

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T15:45:05",
+  "updatedAt": "2027-01-02T01:51:16",
   "status": "等待本周模拟平仓",
-  "period": "2026-12-26 至 2027-01-01",
-  "summary": "本周暂无实际模拟平仓，已有 3 条候选等待复盘。",
+  "period": "2026-12-27 至 2027-01-02",
+  "summary": "本周暂无实际模拟平仓，已有 0 条候选等待复盘。",
   "metrics": {
     "reviewedTrades": 0,
-    "pendingTrades": 3,
+    "pendingTrades": 0,
     "weeklyWinRate": "暂无",
     "overnightTrades": 0,
     "overnightWinRate": "暂无",
