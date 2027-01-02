@@ -242,6 +242,7 @@ def load_open_positions(current_date=None):
 def ledger_entry_state(current_date):
     daily_buys = 0
     confirmation_rows = {}
+    latest_round = {}
     if not LEDGER.exists():
         return daily_buys, confirmation_rows
     with LEDGER.open(newline="", encoding="utf-8") as handle:
@@ -250,10 +251,25 @@ def ledger_entry_state(current_date):
                 continue
             if row.get("entry_status") == "模拟买入":
                 daily_buys += 1
-            if "连续确认" in row.get("risk_note", ""):
-                key = (row.get("market"), row.get("symbol"))
-                confirmation_rows[key] = confirmation_rows.get(key, 0) + 1
+            market = row["market"]
+            latest_round[market] = row["updated_at"]
+            confirmation_rows[market, row["symbol"]] = row
+    confirmation_rows = {
+        key: row for key, row in confirmation_rows.items()
+        if row["updated_at"] == latest_round[key[0]] and "连续确认" in row["risk_note"]
+    }
     return daily_buys, confirmation_rows
+
+
+def confirms_previous(previous, quote, market, updated_at):
+    if not previous:
+        return False
+    old = quote_timestamp({"timestamp": previous.get("quote_time")}, market)
+    new = quote_timestamp(quote, market)
+    if not old or not new:
+        return False
+    elapsed = (datetime.fromisoformat(updated_at) - datetime.fromisoformat(previous["updated_at"])).total_seconds()
+    return 600 <= elapsed <= 1800 and 0 < (new - old).total_seconds() <= 1800
 
 
 def simulated_execution(
@@ -517,7 +533,7 @@ def main():
             required_cash = entry_order_cost(market, quote_price)
             block_reason = ""
             gate_reason = entry_gate_reason(pick, source_status)
-            confirmation_count = confirmation_rows.get(position_key, 0) + 1
+            confirmation_count = 1 + confirms_previous(confirmation_rows.get(position_key), quote, market, updated_at)
             if not open_positions.get(position_key) and not gate_reason and confirmation_count < ENTRY_CONFIRMATIONS:
                 block_reason = (
                     f"强势信号连续确认 {confirmation_count}/{ENTRY_CONFIRMATIONS}；"

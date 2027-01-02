@@ -292,7 +292,9 @@ def execution_performance(executions, today, candidates=None):
         "allLiveWinRate": rate_text(live_wins, len(live_trades)),
         "currentRuleSince": CURRENT_RULES_SINCE.isoformat(timespec="minutes"),
     }
-    if len(current) < 20:
+    if not recent:
+        optimization = "近7天无平仓，历史胜率不能代表近期表现。先检查盘中轮次、行情和连续确认。"
+    elif len(current) < 20:
         optimization = "现行规则样本不足20笔，暂不继续调参；优先恢复A股轮次并积累独立样本。"
     elif average_return is not None and average_return <= 0:
         optimization = "现行规则平均收益不为正，下一轮应收紧趋势与大盘过滤并重新验证。"

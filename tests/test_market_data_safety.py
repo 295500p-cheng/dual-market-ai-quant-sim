@@ -294,6 +294,12 @@ class MarketDataSafetyTests(unittest.TestCase):
             ("us_stock", "cycle"),
         )
 
+    def test_confirmation_requires_fresh_adjacent_quotes(self):
+        prior = {"updated_at": "2026-12-17T02:00:00", "quote_time": "2026-12-17 10:00:00"}
+        for minute, price_minute, expected in [(15, 15, True), (15, 0, False), (45, 45, False), (1, 1, False)]:
+            quote = {"timestamp": f"2026-12-17 10:{price_minute:02}:00"}
+            self.assertEqual(execution.confirms_previous(prior, quote, "A股", f"2026-12-17T02:{minute:02}:00"), expected)
+
     def test_cloud_schedule_selects_daily_review(self):
         self.assertEqual(
             cloud_schedule.cycle_request("5 15 * * 1-5", datetime(2026, 12, 17, 7, 5, tzinfo=timezone.utc)),
